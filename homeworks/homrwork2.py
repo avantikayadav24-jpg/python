@@ -25,3 +25,4 @@ elif choice == 2:
 else:
     print("Invalid choice! Please enter mentioned choices.")
 print("Your holiday Plan is ready! Enjoy your trip!")
+
