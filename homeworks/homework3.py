@@ -1,0 +1,2 @@
+#DAILY ACTIVITY PLANNER
+Homework = int(i)
